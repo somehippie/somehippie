@@ -1,32 +1,52 @@
 ## Paolo Bonaccorsi
 
 Business strategist and creative consultant across A&R, AI training, personal finance and real estate.
+I build the tools behind that work, from software and websites to curricula, and write each one up so
+other people can use it too.
 
-**New to AI?** Every module includes a file you can paste into an AI assistant
-for advice tailored to you. If that sounds unfamiliar or untrustworthy, start
-with the **[AI Starter Kit](https://github.com/somehippie/ai-starter-kit-digital-tasks)**:
-an eight-session (1 hr) research-grounded course for AI skeptics and beginners.
-[Read the curriculum](https://github.com/somehippie/ai-starter-kit-digital-tasks/blob/main/docs/ai-starter-kit.md)
+### Featured
 
-### Other projects
+**[God's Eye View: SF Bay Area edition](https://github.com/somehippie/gods-eye-view/tree/delta-water-layers)** · JavaScript, CesiumJS
 
-**[privacy-curtain](https://github.com/somehippie/privacy-curtain)** — a no-admin
-Windows privacy overlay in C# and PowerShell: hides an automated session on a
-shared PC and blocks local input, without locking the machine. Awareness, not
-lockout.
+A fork of [bilawalsidhu](https://maptheworld.ai/)'s open source 3D globe of live public data (aircraft,
+ships, satellites, cameras), with 50+ commits of my own that make it useful for the Bay Area:
 
-**[gods-eye-view](https://github.com/somehippie/gods-eye-view)** — a spy
-satellite simulator in your browser, except the data is real. Live open source
-spatial intelligence on a photorealistic 3D globe. Created by [bilawalsidhu](https://maptheworld.ai/), this forked repo adds SF Bay Area Specific API's
+- **Local data:** live Caltrain, Capitol Corridor, ACE and SMART trains from 511.org, decoded with a
+  GTFS-Realtime parser written without new dependencies; BART departure boards; nationwide Amtrak
+  trains, used with the data maintainer's permission; California dams and Sacramento–San Joaquin
+  Delta levees.
+- **Analysis:** one-click flight summaries built for pasting into an AI chat, with telemetry, a
+  25-fix trail, turn and climb/descent detection, and the nearest airfields.
+- **Engineering:** cut the number of map entities the line layers draw by 74%, plus touchpad
+  pinch zoom, bigger click targets and stability fixes, all with unit tests.
 
+**[Privacy Curtain](https://github.com/somehippie/privacy-curtain)** · C#, PowerShell
 
-**[small-tech-llc](https://github.com/somehippie/small-tech-llc)** — the site for
-my practice. A&R, AI training, personal finance, creative direction.
-[Live](https://somehippie.github.io/small-tech-llc/)
+Covers every monitor and blocks the physical keyboard and mouse while automated input keeps working,
+so an AI agent can run on a shared PC without anyone walking up and interfering. No installs and no
+admin rights; it compiles with the C# compiler already built into Windows. It is designed to fail
+open: every blocked key press and click is logged, it can ping your phone when someone is at the
+keyboard, and it shows a "while you were away" summary on unlock.
 
-**[paolo-bonaccorsi](https://github.com/somehippie/paolo-bonaccorsi-re)** —
-real estate, Fremont and the East Bay.
-[Live](https://somehippie.github.io/paolo-bonaccorsi-re/)
+**[AI Starter Kit: Digital Tasks](https://github.com/somehippie/ai-starter-kit-digital-tasks)** · Curriculum, CC BY 4.0
+
+An eight-session, research-grounded AI-literacy course for skeptics, beginners and people who have
+stopped getting more out of AI. It teaches verification and calibration before productivity, and is
+built to guard against the failure modes it introduces: sycophancy, cognitive debt, and AI standing in
+for human contact. [Read the curriculum](https://github.com/somehippie/ai-starter-kit-digital-tasks/blob/main/docs/ai-starter-kit.md)
+
+### More
+
+- **[Life Starter Kit](https://github.com/somehippie/life-starter-kit)**: practical starter guides
+  (what to buy, in what order, what goes wrong) with dated sources. Each module ships a file you can
+  paste into an AI assistant, or load as a Claude skill, for advice tailored to you.
+- **[Monthly Rotation](https://github.com/somehippie/playlists)**: my monthly playlists as an
+  interactive record-style calendar, refreshed from Spotify every week by a Python script on GitHub
+  Actions. [Live](https://somehippie.github.io/playlists/)
+- **[Small Tech LLC](https://github.com/somehippie/small-tech-llc)** and
+  **[Paolo Bonaccorsi Real Estate](https://github.com/somehippie/paolo-bonaccorsi-re)**: the sites for
+  my practice and for my real estate work in Fremont and the East Bay, built on one shared design
+  system. [Live](https://somehippie.github.io/small-tech-llc/) · [Live](https://somehippie.github.io/paolo-bonaccorsi-re/)
 
 ### Elsewhere
 
