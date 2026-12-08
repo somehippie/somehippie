@@ -42,7 +42,7 @@ for human contact. [Read the curriculum](https://github.com/somehippie/ai-starte
   paste into an AI assistant, or load as a Claude skill, for advice tailored to you.
 - **[Monthly Rotation](https://github.com/somehippie/playlists)**: my monthly playlists as an
   interactive record-style calendar, refreshed from Spotify every week by a Python script on GitHub
-  Actions. [Live](https://somehippie.github.io/playlists/)
+  Actions. Also has an app for Android and iPhone. [Live](https://somehippie.github.io/playlists/)
 - **[Small Tech LLC](https://github.com/somehippie/small-tech-llc)** and
   **[Paolo Bonaccorsi Real Estate](https://github.com/somehippie/paolo-bonaccorsi-re)**: the sites for
   my practice and for my real estate work in Fremont and the East Bay, built on one shared design
