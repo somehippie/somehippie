@@ -6,6 +6,11 @@ other people can use it too.
 
 ### Featured
 
+**[Monthly Rotation](https://github.com/somehippie/playlists)** · JavaScript, Python
+
+My monthly playlists as an interactive record-style calendar, refreshed from Spotify every week by a
+Python script on GitHub Actions. Also has an app for Android and iPhone. [Live](https://somehippie.github.io/playlists/)
+
 **[God's Eye View: SF Bay Area edition](https://github.com/somehippie/gods-eye-view/tree/delta-water-layers)** · JavaScript, CesiumJS
 
 A fork of [bilawalsidhu](https://maptheworld.ai/)'s open source 3D globe of live public data (aircraft,
@@ -28,25 +33,17 @@ admin rights; it compiles with the C# compiler already built into Windows. It is
 open: every blocked key press and click is logged, it can ping your phone when someone is at the
 keyboard, and it shows a "while you were away" summary on unlock.
 
-**[AI Starter Kit: Digital Tasks](https://github.com/somehippie/ai-starter-kit-digital-tasks)** · Curriculum, CC BY 4.0
-
-An eight-session, research-grounded AI-literacy course for skeptics, beginners and people who have
-stopped getting more out of AI. It teaches verification and calibration before productivity, and is
-built to guard against the failure modes it introduces: sycophancy, cognitive debt, and AI standing in
-for human contact. [Read the curriculum](https://github.com/somehippie/ai-starter-kit-digital-tasks/blob/main/docs/ai-starter-kit.md)
-
 ### More
 
-- **[Life Starter Kit](https://github.com/somehippie/life-starter-kit)**: practical starter guides
-  (what to buy, in what order, what goes wrong) with dated sources. Each module ships a file you can
-  paste into an AI assistant, or load as a Claude skill, for advice tailored to you.
-- **[Monthly Rotation](https://github.com/somehippie/playlists)**: my monthly playlists as an
-  interactive record-style calendar, refreshed from Spotify every week by a Python script on GitHub
-  Actions. Also has an app for Android and iPhone. [Live](https://somehippie.github.io/playlists/)
 - **[Small Tech LLC](https://github.com/somehippie/small-tech-llc)** and
   **[Paolo Bonaccorsi Real Estate](https://github.com/somehippie/paolo-bonaccorsi-re)**: the sites for
   my practice and for my real estate work in Fremont and the East Bay, built on one shared design
   system. [Live](https://somehippie.github.io/small-tech-llc/) · [Live](https://somehippie.github.io/paolo-bonaccorsi-re/)
+- **[AI Starter Kit: Digital Tasks](https://github.com/somehippie/ai-starter-kit-digital-tasks)** · Curriculum, CC BY 4.0: an
+  eight-session, research-grounded AI-literacy course for skeptics, beginners and people who have
+  stopped getting more out of AI. It teaches verification and calibration before productivity, and is
+  built to guard against the failure modes it introduces: sycophancy, cognitive debt, and AI standing in
+  for human contact. [Read the curriculum](https://github.com/somehippie/ai-starter-kit-digital-tasks/blob/main/docs/ai-starter-kit.md)
 
 ### Elsewhere
 
