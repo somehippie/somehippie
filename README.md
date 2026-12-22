@@ -35,11 +35,11 @@ keyboard, and it shows a "while you were away" summary on unlock.
 
 **[Dapped Up](https://github.com/somehippie/dapped-up)** · Java, JavaScript
 
-My business card as an Android app, named for the handshake. The phone acts as an NFC tag, so I hold it
-against someone else's and my link comes up on theirs, with nothing for them to install; on my screen, two
-hands dap. If a tap won't do, they scan the code, or I text it to the number they've just given me. Each
-side of my work has its own card, and a client only ever sees the one I picked. It answers taps only while
-it's open, and it has no internet permission.
+Business card handoff by NFC dap. I touch my Android phone to someone else's and my link comes up on theirs,
+with nothing for them to install; on my screen, two hands dap. If a tap won't do, they scan the code, or I
+text it to the number they've just given me. It comes blank, so anyone can put their own links in and have
+GitHub build the app for them. My copy has a card for each side of my work, and a client only ever sees the
+one I picked.
 
 ### More
 
